@@ -21,3 +21,6 @@ vite.config.d.ts
 # 大文件 / 本地数据（不推公开仓库）
 data/
 finetune_data/
+
+# 内部规划文档（不推公开仓库）
+docs/
