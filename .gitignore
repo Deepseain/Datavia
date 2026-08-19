@@ -1,0 +1,23 @@
+.venv/
+node_modules/
+dist/
+.runtime/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+*.log
+*.pid
+__pycache__/
+*.py[cod]
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+.env
+.env.*
+!.env.example
+
+# 大文件 / 本地数据（不推公开仓库）
+data/
+finetune_data/
